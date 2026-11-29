@@ -9,7 +9,7 @@
 - **组件与浮层选型**：否定判据与决策树，区分 Modal / Drawer / Popconfirm / 页面跳转、Bottom Sheet / ActionSheet / 分栏面板。
 - **交互、动效与工程避坑**：触控热区、安全区、软键盘、手势与滚动、穿透锁死、中文输入法守卫、增高输入框、视口跟随、分栏多窗口；16 种常见动效 + 15 种加载态动效词典；弱网、低算力与户外降级。
 - **可访问性与工程架构**：WCAG 2.1 AA / ARIA、组件拆分与职责、状态管理最简阶梯、参考图转设计契约。
-- **交付门禁**：106 项自查清单（通用基线 48、宽屏后台 14、触屏窄屏 22、桌面 Agent 22），配规则扫描脚本与阴影裁切审计脚本。
+- **交付门禁**：107 项自查清单（通用基线 49、宽屏后台 14、触屏窄屏 22、桌面 Agent 22），配规则扫描脚本与阴影裁切审计脚本。
 
 ## 目录结构
 
@@ -17,9 +17,9 @@
 web-ui-design-system/
 ├── SKILL.md                          # 元数据、核心指令、工作流、硬红线与导航
 ├── references/
-│   ├── 01-foundations-and-tokens.md   # 视觉基石、设计 Token、按钮六态、去 AI 味、i18n/RTL、WCAG/ARIA
+│   ├── 01-foundations-and-tokens.md   # 视觉基石、设计 Token、按钮六态与六模式微交互契约、去 AI 味、i18n/RTL、WCAG/ARIA
 │   ├── 02-layout-patterns.md         # 自适应骨架、布局模式、落地页 Bento、参考图转设计契约
-│   ├── 03-components-and-overlays.md # 组件选型、浮层决策树、侧边栏六种高级交互
+│   ├── 03-components-and-overlays.md # 组件选型、浮层决策树、侧边栏六种高级交互、Speed Dial 展开式入口
 │   ├── 04-interaction-and-engineering.md # 交互手感、动效决策、手势细节、组件架构与状态阶梯
 │   ├── 05-audit-checklist.md         # 交付前自查门禁清单
 │   ├── 06~11-opensource-*.md         # 6 篇开源组件库 / 模板 / 脚手架选型目录
