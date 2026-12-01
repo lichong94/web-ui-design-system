@@ -1,6 +1,6 @@
 ---
 name: web-ui-design-system
-description: 统一自适应的全端前端页面 UI 设计系统与工程规范，一套规则自动适配宽屏后台/SaaS 工作台、手机 App/小程序/H5 触屏窄屏、桌面 Agent/AI 对话工作台三类场景。当任务涉及任何网站开发、新建前端项目、页面 UI 设计与生成、界面搭建、组件选型、高保真原型还原、页面代码审查或 UI 走查验收时，必须自动调用本技能。典型触发：生成后台列表页/表单页/详情页/数据看板、开发手机 App 或小程序页面、搭建桌面 AI 对话工作台、设计组件与浮层、审查前端页面配色/圆角/边框/按钮状态/表格对齐/安全区/触控热区/软键盘/阴影裁切/输入法与滚动体验，以及响应式降级、出海多语言与 RTL 适配。规范对标 Linear 与 Apple Notes 极简克制风格，含可复用 TSX 模板、Python 规则扫描脚本与桌面阴影裁切审计脚本；另附 6 个开源 React/Vue 组件库、落地页模板、SaaS 全栈脚手架、后台仪表盘模板与动效组件的选型目录，用于从零起步时挑选外部成熟方案。
+description: 统一自适应的全端前端页面 UI 设计系统与工程规范，一套规则自动适配宽屏后台/SaaS 工作台、手机 App/小程序/H5 触屏窄屏、桌面 Agent/AI 对话工作台三类场景。当任务涉及任何网站开发、新建前端项目、页面 UI 设计与生成、界面搭建、组件选型、高保真原型还原、页面代码审查或 UI 走查验收时，必须自动调用本技能。典型触发：生成后台列表页/表单页/详情页/数据看板、开发手机 App 或小程序页面、搭建桌面 AI 对话工作台、设计组件与浮层、审查前端页面配色/圆角/边框/按钮状态/表格对齐/安全区/触控热区/软键盘/阴影裁切/输入法与滚动体验，以及响应式降级、出海多语言与 RTL 适配。规范对标 Linear 与 Apple Notes 极简克制风格，含可复用 TSX 模板、Python 规则扫描脚本与桌面阴影裁切审计脚本；另附一篇开源 React/Vue 组件库、落地页模板、SaaS 脚手架、后台仪表盘与动效组件选型速查，用于从零起步时挑选外部成熟方案。
 ---
 
 # 全端自适应前端 UI 设计系统
@@ -78,18 +78,9 @@ description: 统一自适应的全端前端页面 UI 设计系统与工程规范
 
 ## 开源 UI 套件选型参考（从零起步时查阅）
 
-下列 6 个项目为 GitHub 星标筛选的开源外部方案，仅用于**从零起步、尚未建立技术栈**时挑选组件库/模板/脚手架；**已有项目一律沿用其现有设计系统与组件库**，不为风格统一强行引入第二套重复库。每份文档含仓库链接、技术栈、协议、功能要点、上手命令与注意事项，按需读取，不要全量加载。星标为 2026-11-21 检索时点近似值，组件清单与协议以各仓库实时信息为准。
+外部成熟方案统一收录在 [06-opensource-selection.md](./references/06-opensource-selection.md)，含仓库链接、技术栈、协议、定位要点、上手命令与组合建议。仅用于**从零起步、尚未建立技术栈**时挑选组件库/模板/脚手架；**已有项目一律沿用其现有设计系统与组件库**，不为风格统一强行引入第二套重复库。技术栈与协议以各仓库实时信息为准。
 
-| 场景 | 项目 | 技术栈 | 参考文档 |
-| --- | --- | --- | --- |
-| React/Next.js 产品站、中后台，需可自主改造的组件 | shadcn/ui | React + Tailwind + Radix | `references/06-opensource-shadcn-ui.md` |
-| 公司官网、产品/营销落地页，改文案图片即可上线 | Cruip Simple Light | React/Next.js + Tailwind（GPL，不可转售模板） | `references/07-opensource-cruip-landing.md` |
-| 带登录、团队/多租户、权限、国际化的付费 SaaS 产品 | SaaS-Boilerplate | Next.js + React 19 + Tailwind + Shadcn | `references/08-opensource-saas-boilerplate.md` |
-| Vue 3 中后台、数据密集型系统 | Naive UI | Vue 3 + TypeScript | `references/09-opensource-naive-ui.md` |
-| 官网/首页需滚动动画、氛围感动效组件 | Magic UI | React + Tailwind + Framer Motion | `references/10-opensource-magicui.md` |
-| 快速搭建 Material 风格后台仪表盘骨架 | Devias Kit - React | React + Next.js + MUI | `references/11-opensource-material-kit-react.md` |
-
-组合建议：官网/宣传页先用 Cruip 模板，缺动效补 Magic UI；React 中后台组件选 shadcn/ui，仪表盘布局参考 Devias Kit；Vue 中后台选 Naive UI；完整 SaaS 产品基于 SaaS-Boilerplate 二次开发。除 Naive UI 属 Vue 外，其余均为 React/Next.js 工程化项目；PHP/ThinkPHP 传统页面不能直接安装其中组件，只能参考版式与交互。
+组合速记：官网/宣传页先 Cruip 模板，缺动效补 Magic UI；React 中后台选 shadcn/ui，仪表盘布局参考 Devias Kit；Vue 中后台选 Naive UI；完整 SaaS 产品基于 SaaS-Boilerplate 二次开发。除 Naive UI 属 Vue 外，其余均为 React/Next.js 工程化项目；PHP/ThinkPHP 传统页面不能直接安装其中组件，只能参考版式与交互。
 
 ## 开箱即用模板
 
